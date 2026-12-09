@@ -27,9 +27,6 @@ mp3-sample/
 ├── lib/
 │   └── jlayer-1.0.1.jar    MP3 decoder library (JLayer)
 ├── songs/                  put your .mp3 files here
-│   ├── GEHLEE - Closer.mp3
-│   ├── Mariah Deborah - Na Para Bang.mp3
-│   └── Phoebe Bridgers - Waiting Room.mp3
 └── build/                  compiled .class files (created automatically)
 ```
 
